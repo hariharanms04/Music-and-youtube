@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Raivo Music</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Your Library</string>
+    <string name="now_playing">NOW PLAYING</string>
+    <string name="speed_dial">Speed dial</string>
+    <string name="shuffle_play">Shuffle play</string>
+    <string name="quick_picks">Quick picks</string>
+    <string name="artists_for_you">Artists for you</string>
+    <string name="new_releases">New releases</string>
+    <string name="charts">Charts</string>
+    <string name="moods_and_genres">Moods &amp; genres</string>
+    <string name="liked_songs">Liked Songs</string>
+    <string name="local_audio">Local Audio</string>
+    <string name="downloads">Downloads</string>
+    <string name="recently_played">Recently Played</string>
+    <string name="play">Play</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="queue">Queue</string>
+    <string name="search_hint">What do you want to listen to?</string>
+    <string name="notification_channel_name">Music Playback</string>
+</resources>

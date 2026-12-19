@@ -1,0 +1,15 @@
+
+# Node.js
+**/node_modules/
+**/.serverless/
+**/dist/
+**/coverage/
+
+# Android / Gradle
+**/build/
+**/.gradle/
+**/local.properties/
+
+# Environment files
+.env
+.env.*
